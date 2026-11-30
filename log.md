@@ -54,3 +54,8 @@ Liquid Glass считается AGSL-шейдером (API 33+) с откато�
 `apps/launcher-lab`: сетка иконок установленных приложений, док, iOS-сквирклы и блик. Проверено на
 эмуляторе Pixel 10 Pro XL (Android 17). Настоящий форк Launcher3 собирается только в дереве
 LineageOS — лаборатория его не заменяет.
+
+## [2026-11-30] deploy | публичный репозиторий polite-cat-2001/iosp
+
+Запушены `main`, `chore/init-better` и `feat/launcher-lab`, добавлен `origin`. В репозиторий
+положены Apache-2.0 и README.
