@@ -59,3 +59,8 @@ LineageOS — лаборатория его не заменяет.
 
 Запушены `main`, `chore/init-better` и `feat/launcher-lab`, добавлен `origin`. В репозиторий
 положены Apache-2.0 и README.
+
+## [2026-11-30] docs | подключена цепочка matt-pocock: GitHub Issues, triage, domain
+
+`docs/agents/` (`issue-tracker`, `triage-labels`, `domain`), блок `## Agent skills` в `AGENTS.md`,
+пять меток triage в GitHub Issues.

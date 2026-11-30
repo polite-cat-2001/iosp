@@ -48,6 +48,20 @@ adb shell am start -n org.iosp.launcherlab/.MainActivity
 `local.properties` с `sdk.dir` не коммитится. Настоящий лаунчер — форк Launcher3 — собирается
 только в дереве LineageOS на Linux-машине.
 
+## Agent skills
+
+### Issue tracker
+
+Задачи и спеки живут в GitHub Issues этого репозитория. См. `docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+Пять канонических ролей, строки меток совпадают с именами. См. `docs/agents/triage-labels.md`.
+
+### Domain docs
+
+Single-context: глоссарий `docs/wiki/glossary.md`, решения — `docs/adr/`. См. `docs/agents/domain.md`.
+
 <!-- ai-playbook:begin principles 0.14.1 sha256:0ffb45f8d9f8 -->
 ## Принципы работы
 
