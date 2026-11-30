@@ -36,8 +36,9 @@ _Avoid_: overview-сервис, recents-сервис
 _Avoid_: app switcher, overview, недавние
 
 **Trebuchet**:
-Лаунчер LineageOS, форк AOSP Launcher3, взятый за основу лаунчера проекта.
-_Avoid_: Launcher3 (это апстрим, не наш форк)
+Историческое имя лаунчера LineageOS до ветки 22.2; с 23.0 он ведётся как
+`android_packages_apps_Launcher3`. Устройство — [[launcher]].
+_Avoid_: использовать как имя текущего репозитория
 
 **Platform key**:
 Ключ подписи, которым подписан образ и системные приложения; только он даёт привилегированные

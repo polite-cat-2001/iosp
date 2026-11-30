@@ -8,9 +8,10 @@
 | Константа | Значение | Где задаётся | Зачем |
 |---|---|---|---|
 | Целевое устройство | `tokay` (Pixel 9) | манифест в `rom/` | единственное целевое железо |
-| Версия Android | Android 16, текущая ветка LineageOS | манифест в `rom/` | AGSL доступен, блобы и HAL родные |
+| Версия Android | Android 17, ветка LineageOS `lineage-24.0` | манифест в `rom/` | AGSL доступен, блобы и HAL родные |
 | Минимум для AGSL | API 33 (`TIRAMISU`) | `Build.VERSION_CODES.TIRAMISU` | ниже — только blur |
 | Минимум для `RenderEffect` | API 31 (`S`) | `Build.VERSION_CODES.S` | ниже — статичный фон |
+| minSdk приложений | 33 | `apps/launcher-lab/app/build.gradle.kts` | AGSL и `PackageManager`-флаги без ветвлений |
 
 ## Сборочная машина
 

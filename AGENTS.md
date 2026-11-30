@@ -3,8 +3,8 @@
 ## Что это
 
 iosp — открытая Android-прошивка на базе LineageOS, воспроизводящая визуальный язык iOS: лаунчер,
-SystemUI, «Настройки» и стандартные приложения. Целевое устройство — Pixel 9 (`tokay`), текущая
-ветка LineageOS (Android 16). Ассеты Apple (иконки, SF Pro, обои) в репозиторий не попадают:
+SystemUI, «Настройки» и стандартные приложения. Целевое устройство — Pixel 9 (`tokay`), ветка
+LineageOS `lineage-24.0` (Android 17). Ассеты Apple (иконки, SF Pro, обои) в репозиторий не попадают:
 проект публичный, это условие его существования.
 
 **Актуальная картина проекта живёт в вики: `docs/wiki/index.md` — начинать оттуда.** Этот файл
@@ -21,7 +21,7 @@ Linux-сборочной машине, в репозитории его нет.
 
 - **Ассеты Apple.** Одна иконка Apple или SF Pro в коммите — и публичный репозиторий получает
   DMCA-takedown. Все ассеты рисуются в проекте.
-- **Рекасты живут в лаунчере.** Quickstep — часть Trebuchet/Launcher3. Подмена лаунчера без
+- **Рекасты живут в лаунчере.** Quickstep — часть Launcher3. Подмена лаунчера без
   `IOverviewProxy` ломает рекасты, но система грузится и выглядит нормально.
 - **Подпись платформы.** Без platform key приложение не получает привилегированные разрешения
   (`WRITE_SECURE_SETTINGS` и подобные) и молча деградирует до обычного app.
@@ -36,10 +36,17 @@ Linux-сборочной машине, в репозитории его нет.
 
 ## Сборка / запуск
 
-Кода пока нет: репозиторий содержит только документацию и решения. Первый Gradle-проект — лаунчер
-в `apps/launcher`; проверенные команды появятся здесь вместе с ним.
+Лаборатория лаунчера (`apps/launcher-lab`, Kotlin/Compose):
 
-Требования к сборочной машине и фактические параметры ноутбука — `docs/wiki/constants.md`.
+```bash
+cd apps/launcher-lab
+JAVA_HOME=/opt/homebrew/opt/openjdk@21/libexec/openjdk.jdk/Contents/Home ./gradlew assembleDebug
+adb install -r app/build/outputs/apk/debug/app-debug.apk
+adb shell am start -n org.iosp.launcherlab/.MainActivity
+```
+
+`local.properties` с `sdk.dir` не коммитится. Настоящий лаунчер — форк Launcher3 — собирается
+только в дереве LineageOS на Linux-машине.
 
 <!-- ai-playbook:begin principles 0.14.1 sha256:0ffb45f8d9f8 -->
 ## Принципы работы

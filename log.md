@@ -48,3 +48,9 @@ Liquid Glass считается AGSL-шейдером (API 33+) с откато�
 `AGENTS.md` с командными блоками, `docs/wiki/` (`architecture`, `lineageos-base`, `launcher`,
 `settings-app`, `liquid-glass`, `constants`, `open-questions`, `glossary`), `log.md`, плагин хуков
 вики, `CONTEXT.md`-указатель.
+
+## [2026-11-30] feat | лаборатория лаунчера: сетка, док и сквирклы на Compose
+
+`apps/launcher-lab`: сетка иконок установленных приложений, док, iOS-сквирклы и блик. Проверено на
+эмуляторе Pixel 10 Pro XL (Android 17). Настоящий форк Launcher3 собирается только в дереве
+LineageOS — лаборатория его не заменяет.

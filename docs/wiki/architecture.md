@@ -19,7 +19,7 @@ iosp — открытая прошивка на базе LineageOS для Pixel 
 
 | Компонент | Где | За что отвечает | Страница |
 |---|---|---|---|
-| Лаунчер | `apps/launcher` | домашний экран, док, app drawer, подмена иконок; форк Trebuchet | [[launcher]] |
+| Лаунчер | `apps/launcher-lab` + дерево LineageOS | лаборатория визуала; форк Launcher3 | [[launcher]] |
 | Настройки | `apps/settings` | системное приложение с iOS-структурой, привилегированные права | [[settings-app]] |
 | Liquid Glass | `apps/glass` | AGSL-шейдер, fallback, блик иконок | [[liquid-glass]] |
 | SystemUI | `rom/patches` | локскрин, шторка, Control Center, статус-бар | [[lineageos-base]] |
@@ -27,9 +27,11 @@ iosp — открытая прошивка на базе LineageOS для Pixel 
 
 ## Вехи
 
-M1 — лаунчер и «Настройки» как обычные APK; сторонние приложения из Play используются как материал
-для проверки иконок. M2 — сборка ROM и SystemUI. Дальше приложения по одному: Phone, Messages,
-Photos, Camera, Clock, Calculator, Calendar, Files, Notes.
+M1 — визуальная лаборатория (домашний экран, иконки, стекло) и «Настройки» как обычные APK;
+сторонние приложения из Play используются как материал для проверки иконок. Настоящий форк
+лаунчера начинается после подъёма дерева LineageOS на Linux-машине. M2 — сборка ROM и SystemUI.
+Дальше приложения по одному: Phone, Messages, Photos, Camera, Clock, Calculator, Calendar, Files,
+Notes.
 
 ## Инварианты проекта
 
